@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+data/*.db
+data/cache/
+output/*
+!output/.gitkeep
+.env

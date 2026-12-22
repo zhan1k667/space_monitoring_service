@@ -1,0 +1,11 @@
+{
+  "database": "data/space_monitoring.db",
+  "cache_dir": "data/cache",
+  "output_dir": "output",
+  "nasa_api_key": "DEMO_KEY",
+  "request_timeout": 20,
+  "retries": 3,
+  "cache_hours": 12,
+  "days_ahead": 7,
+  "launches_url": "https://en.wikipedia.org/wiki/2025_in_spaceflight"
+}
